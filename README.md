@@ -6,7 +6,7 @@ Bilingual school-learning books for Nursery to Class 5, developed in Hindi and E
 
 
 - **[Nursery Cover Artwork](books/nursery/cover.svg)** — मौलिक वेक्टर कवर चित्र।
-- **[Printable Preview](books/nursery/PRINT_PREVIEW.html)** — कवर और 74 अंदरूनी अभ्यास/पाठ पेज (HTML preview), जिनमें चार चित्रयुक्त कहानी-पृष्ठ भी हैं।
+- **[Printable Preview](books/nursery/PRINT_PREVIEW.html)** — कवर और 78 अंदरूनी अभ्यास/पाठ पेज (HTML preview), जिनमें चित्रयुक्त कहानियाँ और alphabet practice शामिल हैं।
 
 
 - **[Nursery Story Illustrations](books/nursery/art/)** — पानी की बूँद, दो दोस्त, नन्ही चिड़िया और पौधे के मौलिक SVG चित्र।
@@ -15,6 +15,7 @@ Bilingual school-learning books for Nursery to Class 5, developed in Hindi and E
 - **[Print Production Checklist](books/nursery/PRINT_PRODUCTION_CHECKLIST.md)** — भाषा, सुरक्षा, चित्र, प्रिंट और रिलीज़ जाँच।
 - **[Original Stories & Rhymes](books/nursery/STORIES_AND_RHYMES.md)** — पाँच कविताएँ और पाँच छोटी कहानियाँ, गतिविधियों सहित।
 - **[Learning Outcomes & Editorial Checklist](books/nursery/LEARNING_OUTCOMES_AND_REVIEW.md)** — सीखने के लक्ष्य और प्रकाशन से पहले गुणवत्ता-जाँच।
+- **[Expanded Alphabet & Akshar Workbook](books/nursery/ALPHABET_AKSHAR_WORKBOOK.md)** — A–Z capital/small letters, हिंदी स्वर-व्यंजन, लिखने की जगह और निरीक्षण सूची।
 - **[Alphabet & Number Practice Sheets](books/nursery/LETTER_NUMBER_PRACTICE.md)** — A–Z, हिंदी स्वर-व्यंजन और 1–10 अभ्यास।
 - **[12-Week Nursery Teaching Plan](books/nursery/TEACHER_12_WEEK_PLAN.md)** — कक्षा का लचीला साप्ताहिक क्रम, गतिविधियाँ और मूल्यांकन।
 - **[Nursery Teacher Answer Guide](books/nursery/TEACHER_ANSWER_GUIDE.md)** — बंद-उत्तर वाले अभ्यासों के उत्तर और मूल्यांकन सुझाव।
