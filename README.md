@@ -11,6 +11,7 @@ Bilingual school-learning books for Nursery to Class 5, developed in Hindi and E
 
 - **[Nursery Picture Cards](books/nursery/PICTURE_CARDS.svg)** — फल, वस्तुएँ, प्रकृति, वाहन और आकार के मौलिक वेक्टर चित्र।
 
+- **[Original Stories & Rhymes](books/nursery/STORIES_AND_RHYMES.md)** — पाँच कविताएँ और पाँच छोटी कहानियाँ, गतिविधियों सहित।
 - **[Learning Outcomes & Editorial Checklist](books/nursery/LEARNING_OUTCOMES_AND_REVIEW.md)** — सीखने के लक्ष्य और प्रकाशन से पहले गुणवत्ता-जाँच।
 - **[Alphabet & Number Practice Sheets](books/nursery/LETTER_NUMBER_PRACTICE.md)** — A–Z, हिंदी स्वर-व्यंजन और 1–10 अभ्यास।
 - **[12-Week Nursery Teaching Plan](books/nursery/TEACHER_12_WEEK_PLAN.md)** — कक्षा का लचीला साप्ताहिक क्रम, गतिविधियाँ और मूल्यांकन।
