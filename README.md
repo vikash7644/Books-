@@ -11,6 +11,8 @@ Bilingual school-learning books for Nursery to Class 5, developed in Hindi and E
 
 - **[Nursery Picture Cards](books/nursery/PICTURE_CARDS.svg)** — फल, वस्तुएँ, प्रकृति, वाहन और आकार के मौलिक वेक्टर चित्र।
 
+- **[Nursery Teacher Answer Guide](books/nursery/TEACHER_ANSWER_GUIDE.md)** — बंद-उत्तर वाले अभ्यासों के उत्तर और मूल्यांकन सुझाव।
+
 ## Publishing imprint
 **Nayi Disha Kids Press** — proposed imprint name; name/trademark availability has not yet been checked.
 
