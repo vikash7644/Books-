@@ -5,6 +5,10 @@ Bilingual school-learning books for Nursery to Class 5, developed in Hindi and E
 - **[MASTER NURSERY BOOK](books/nursery/MASTER_NURSERY_BOOK.md)** — संयुक्त Hindi + English Nursery मुख्य पांडुलिपि और अभ्यास-पुस्तिका।
 
 
+- **[Nursery Cover Artwork](books/nursery/cover.svg)** — मौलिक वेक्टर कवर चित्र।
+- **[Printable Preview](books/nursery/PRINT_PREVIEW.html)** — कवर और दो नमूना अंदरूनी पेज।
+
+
 ## Publishing imprint
 **Nayi Disha Kids Press** — proposed imprint name; name/trademark availability has not yet been checked.
 
