@@ -19,11 +19,19 @@ Bilingual school-learning books for Nursery to Class 5, developed in Hindi and E
 - UKG
 - Classes 1–5
 
-## Nursery manuscript
-See [Nursery: My First Learning Book](books/nursery/MANUSCRIPT.md).
+## Nursery book files
+- [Original manuscript](books/nursery/MANUSCRIPT.md)
+- [Expanded textbook — 31 lessons](books/nursery/EXPANDED_TEXTBOOK.md)
+- [Detailed lessons 1–10](books/nursery/LESSON_EXPANSION_PART_1.md)
+- [Detailed lessons 11–20](books/nursery/LESSON_EXPANSION_PART_2.md)
+- [Detailed lessons 21–31](books/nursery/LESSON_EXPANSION_PART_3.md)
+- [Practice workbook — 24 worksheets](books/nursery/PRACTICE_WORKBOOK.md)
+- [Page design and illustration production guide](books/nursery/DESIGN_AND_ARTWORK_SPEC.md)
+- [Page plan](books/nursery/PAGE_PLAN.md)
+- [Illustration brief](books/nursery/ILLUSTRATION_BRIEF.md)
 
 ## Important publication status
-This repository contains an original draft manuscript, not a board-approved textbook. Before sale or school adoption, have an early-years educator review learning outcomes, language, sequence, accessibility, and age suitability. Add professionally prepared illustrations, page design, ISBN (if applicable), publisher/printer details, and legal deposit/copyright information as applicable.
+This repository contains original draft manuscripts and production specifications, not a board-approved or print-ready textbook. Before sale or school adoption, have an early-years educator review learning outcomes, language, sequence, accessibility, and age suitability. Add professionally prepared individual illustrations, actual typeset pages, ISBN (if applicable), publisher/printer details, and legal deposit/copyright information as applicable.
 
 ## License
 All original content in this repository is reserved by the project owner unless a separate license is added. Third-party assets must not be added without permission.
