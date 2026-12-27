@@ -6,9 +6,10 @@ Bilingual school-learning books for Nursery to Class 5, developed in Hindi and E
 
 
 - **[Nursery Cover Artwork](books/nursery/cover.svg)** — मौलिक वेक्टर कवर चित्र।
-- **[Printable Preview](books/nursery/PRINT_PREVIEW.html)** — कवर और 84 अंदरूनी अभ्यास/पाठ पेज (HTML preview), जिनमें चित्रयुक्त कहानियाँ, alphabet और colouring pages शामिल हैं।
+- **[Printable Preview](books/nursery/PRINT_PREVIEW.html)** — कवर और 90 अंदरूनी अभ्यास/पाठ पेज (HTML preview), जिनमें कहानियाँ, alphabet, colouring और शुरुआती maths शामिल हैं।
 
 
+- **[Nursery Maths Workbook](books/nursery/MATHS_COUNT_COMPARE_PLAY.md)** — गिनती, मिलान, तुलना, शुरुआती जोड़-घटाव, आकार और पैटर्न।
 - **[Colouring & Picture Talk Workbook](books/nursery/COLOURING_AND_PICTURE_TALK.md)** — छह मौलिक रंग भरो चित्र और द्विभाषी पहचान गतिविधियाँ।
 - **[Nursery Story Illustrations](books/nursery/art/)** — पानी की बूँद, दो दोस्त, नन्ही चिड़िया और पौधे के मौलिक SVG चित्र।
 - **[Nursery Picture Cards](books/nursery/PICTURE_CARDS.svg)** — फल, वस्तुएँ, प्रकृति, वाहन और आकार के मौलिक वेक्टर चित्र।
