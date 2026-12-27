@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2200" viewBox="0 0 1600 2200">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6d9"/><stop offset="1" stop-color="#e7f6ff"/></linearGradient>
+ <pattern id="dots" width="70" height="70" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="5" fill="#f4b942" opacity=".32"/></pattern>
+</defs>
+<rect width="1600" height="2200" fill="url(#bg)"/><rect width="1600" height="2200" fill="url(#dots)"/>
+<circle cx="180" cy="210" r="90" fill="#ffcf5a"/><circle cx="1420" cy="330" r="125" fill="#b8e4cf"/>
+<path d="M0 1670 Q400 1480 800 1660 T1600 1600 V2200 H0Z" fill="#b9e6c8"/>
+<path d="M0 1830 Q400 1680 800 1840 T1600 1780 V2200 H0Z" fill="#83cfa8"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">
+ <text x="800" y="210" font-size="54" font-weight="700" fill="#245b63">NAYI DISHA KIDS PRESS</text>
+ <text x="800" y="470" font-size="150" font-weight="800" fill="#ef765d">मेरी पहली किताब</text>
+ <text x="800" y="625" font-size="170" font-weight="800" fill="#245b63">NURSERY</text>
+ <text x="800" y="720" font-size="58" font-weight="600" fill="#46666b">Hindi + English</text>
+ <text x="800" y="825" font-size="42" fill="#46666b">देखो • सुनो • बोलो • सीखो • खेलो</text>
+</g>
+<!-- smiling sun -->
+<circle cx="800" cy="1080" r="130" fill="#ffcc55"/><g stroke="#eaa52c" stroke-width="18" stroke-linecap="round"><path d="M800 890v-65 M800 1330v65 M610 1080h-65 M990 1080h65 M665 945l-48-48 M935 1215l48 48 M935 945l48-48 M665 1215l-48 48"/></g>
+<g fill="#614b3c"><ellipse cx="755" cy="1060" rx="12" ry="19"/><ellipse cx="845" cy="1060" rx="12" ry="19"/></g><path d="M750 1120 Q800 1175 850 1120" fill="none" stroke="#b95c4a" stroke-width="14" stroke-linecap="round"/>
+<!-- two children -->
+<g>
+ <circle cx="520" cy="1440" r="110" fill="#a96b43"/><path d="M405 1430 Q420 1290 535 1310 Q635 1325 630 1440 Q570 1385 520 1390 Q465 1380 405 1430" fill="#3c2c28"/>
+ <circle cx="485" cy="1440" r="12" fill="#30251f"/><circle cx="555" cy="1440" r="12" fill="#30251f"/><path d="M490 1490 Q520 1520 550 1490" fill="none" stroke="#7d342e" stroke-width="10" stroke-linecap="round"/>
+ <path d="M385 1740 Q385 1560 520 1550 Q660 1560 665 1740Z" fill="#ef765d"/>
+ <circle cx="1080" cy="1440" r="110" fill="#d99a69"/><path d="M970 1425 Q970 1305 1090 1310 Q1200 1320 1195 1440 Q1145 1385 1085 1390 Q1020 1380 970 1425" fill="#49352d"/>
+ <circle cx="1045" cy="1440" r="12" fill="#30251f"/><circle cx="1115" cy="1440" r="12" fill="#30251f"/><path d="M1050 1490 Q1080 1520 1110 1490" fill="none" stroke="#7d342e" stroke-width="10" stroke-linecap="round"/>
+ <path d="M945 1740 Q945 1560 1080 1550 Q1220 1560 1225 1740Z" fill="#6aa6dc"/>
+</g>
+<g fill="#fff" opacity=".9"><path d="M150 1050 q0-60 70-60 q35-65 95-10 q75 0 60 70Z"/><path d="M1220 900 q0-55 65-55 q35-60 90-8 q70 0 58 63Z"/></g>
+<g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" fill="#245b63">
+ <text x="800" y="1950" font-size="48" font-weight="700">बच्चों के लिए रंगीन सीखने की शुरुआत</text>
+ <text x="800" y="2030" font-size="34">नाम: __________________________</text>
+</g>
+</svg>
