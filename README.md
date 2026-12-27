@@ -2,6 +2,9 @@
 
 Bilingual school-learning books for Nursery to Class 5, developed in Hindi and English.
 
+- **[MASTER NURSERY BOOK](books/nursery/MASTER_NURSERY_BOOK.md)** — संयुक्त Hindi + English Nursery मुख्य पांडुलिपि और अभ्यास-पुस्तिका।
+
+
 ## Publishing imprint
 **Nayi Disha Kids Press** — proposed imprint name; name/trademark availability has not yet been checked.
 
